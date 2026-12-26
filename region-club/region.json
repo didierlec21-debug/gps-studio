@@ -1,0 +1,28 @@
+{
+  "nom": "Saint-Jean-sur-Richelieu et environs",
+  "bbox": [
+    45.256,
+    -73.344,
+    45.384,
+    -73.184
+  ],
+  "centre": [
+    45.3085,
+    -73.2525
+  ],
+  "fichiers": {
+    "pied": {
+      "fichier": "pied.json.gz",
+      "voies": 8169,
+      "date": "2026-12-07T21:08:38.456Z",
+      "octets": 491902
+    },
+    "velo": {
+      "fichier": "velo.json.gz",
+      "voies": 7565,
+      "date": "2026-12-07T21:09:29.697Z",
+      "octets": 459261
+    }
+  },
+  "attribution": "© contributeurs OpenStreetMap, licence ODbL"
+}

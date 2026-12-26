@@ -1,0 +1,1 @@
+import{reprendreGuidage as e}from"./navigation-L_71Ue9m.js";async function t(t){t.ecouter(e=>{e.type===`retour`&&(document.querySelector(`[role="dialog"]`)?window.dispatchEvent(new KeyboardEvent(`keydown`,{key:`Escape`})):t.quitter())}),await e().catch(()=>{})}export{t as demarrerApplication};
